@@ -1,0 +1,7 @@
+pandas==3.1.2
+matplotlib==3.11.2
+notebook==7.7.0
+ipykernel==7.4.0
+nbconvert==7.18.0
+dvc==3.67.1
+PyYAML==6.0.5
