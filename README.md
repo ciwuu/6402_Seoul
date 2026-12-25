@@ -6,7 +6,7 @@
 
 ## Данные
 
-[Seoul Bike Sharing Demand, UCI](https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Файл SeoulBikeData.csv переименован в data/raw_dataset.csv без изменения содержимого. В нём 8 760 часов с декабря 2017 по ноябрь 2018 года. После исключения 295 часов закрытия осталось 8 465 наблюдений.
+[Seoul Bike Sharing Demand, UCI](https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand). Файл SeoulBikeData.csv переименован в data/raw_dataset.csv без изменения содержимого. В нём 8 760 часов с декабря 2017 по ноябрь 2018 года. После исключения 295 часов закрытия осталось 8 465 наблюдений.
 
 При каждом изменении больших CSV история Git может существенно вырасти. Git хранит компактный файл data/raw_dataset.csv.dvc с контрольной суммой и размером, а DVC хранит содержимое отдельно и восстанавливает версию, соответствующую коммиту.
 
